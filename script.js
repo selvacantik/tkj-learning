@@ -1,6 +1,5 @@
-script.js
-const SUPABASE_URL = "MASUKKAN_URL_SUPABASE_KAMU";
-const SUPABASE_ANON_KEY = "MASUKKAN_ANON_PUBLIC_KEY_KAMU";
+const SUPABASE_URL = "https://nugatsjcenmnopwjadkq.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_Ie0OzeBh9trMDyxcnoRiAA_3H1WvBUO";
 
 const db = window.supabase.createClient(
   SUPABASE_URL,
