@@ -1,0 +1,78 @@
+index.html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TKJ Learning</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="hero-header">
+    <div class="crown">♕</div>
+    <h1>TKJ LEARNING</h1>
+    <p>TECHNOLOGY · KNOWLEDGE · FUTURE</p>
+  </header>
+
+  <nav class="navigation">
+    <button class="nav-btn active" data-page="home">⌂ Beranda</button>
+    <button class="nav-btn" data-page="1">Materi 1</button>
+    <button class="nav-btn" data-page="2">Materi 2</button>
+    <button class="nav-btn" data-page="3">Materi 3</button>
+  </nav>
+
+  <main>
+    <section id="home-page">
+      <div class="welcome">
+        <div class="ornament">✧ ───── ✧ ───── ✧</div>
+        <p class="welcome-label">WELCOME TO TKJ LEARNING</p>
+        <h2>Explore. Learn.<br>Discover.</h2>
+        <p class="welcome-desc">
+          Belajar teknologi dan jaringan komputer
+          dengan pengalaman yang menyenangkan.
+        </p>
+        <button class="start-btn" onclick="goToMaterials()">
+          ✧ Mulai Belajar →
+        </button>
+      </div>
+
+      <section class="materials-section" id="materials">
+        <div class="section-ornament">✧</div>
+        <h2>Jelajahi Materi</h2>
+        <p class="section-subtitle">Pilih perjalanan belajarmu</p>
+
+        <div id="material-cards" class="material-cards">
+          <p class="loading">Memuat materi...</p>
+        </div>
+
+        <div class="bottom-ribbon">
+          LEARN · EXPLORE · GROW
+        </div>
+      </section>
+    </section>
+
+    <section id="detail-page" class="detail-page hidden">
+      <button class="back-btn" onclick="showPage('home')">
+        ← Kembali ke Beranda
+      </button>
+      <div class="detail-card">
+        <p class="welcome-label">TKJ LEARNING</p>
+        <h2 id="detail-title">Judul Materi</h2>
+        <div class="gold-line">✧ ───────── ✧</div>
+        <div id="detail-content" class="detail-content"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>✧ © 2026 TKJ LEARNING ✧</p>
+    <small>Technology · Knowledge · Future</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>
